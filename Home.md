@@ -5,8 +5,9 @@ Le club d'aéromodélisme de Pepinster voudrait mettre à jour leur site web car
 
 ## Composition du groupe
 * CONDE Ibrahima 
-* VIROUX Nicolas  
 * LIBER Maxime 
+* VIROUX Nicolas  
+
 
 ## Outils gestion de projet:
 * [Trello](https://trello.com/b/9oN1cOqR/caponweb)

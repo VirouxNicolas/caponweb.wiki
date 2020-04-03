@@ -14,6 +14,7 @@ Le club d'aéromodélisme de Pepinster voudrait mettre à jour leur site web car
 * [Clockify](https://clockify.me/tracker)
 
 ## Structure du site 
+![caponweb](https://github.com/VirouxNicolas/caponweb/blob/master/caponweb.JPG)
 
 ## Schéma de la base de données
 

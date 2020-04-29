@@ -17,4 +17,8 @@ Le club d'aéromodélisme de Pepinster voudrait mettre à jour leur site web car
 ![caponweb](https://github.com/VirouxNicolas/caponweb/blob/master/caponweb.JPG)
 
 ## Schéma de la base de données
+## Liste des users story
+https://docs.google.com/document/d/1y1IdTNeMnzpW_mg0m6PwGJ-6Mem_aDzjl8z15hxGU8c/edit?usp=sharing
 
+## 3 users story détaillées
+https://docs.google.com/document/d/1rWUyvCQ1HGnFay0A8aXg8YnoqXubl6zuFWGosMhm2ls/edit?usp=sharing

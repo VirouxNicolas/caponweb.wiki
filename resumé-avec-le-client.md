@@ -1,1 +1,1 @@
-# Résumé des interactions avec le client 
+# Résumé des interactions avec le client (_Maxime_)

@@ -20,7 +20,7 @@
 
 * [R10]()
 
-* [R11](https://github.com/VirouxNicolas/caponweb/wiki/Link)
+* [R11](https://github.com/VirouxNicolas/caponweb/wiki/Tous-les-liens-du-projet)
 
 * [R12]()
 

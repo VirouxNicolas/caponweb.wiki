@@ -4,7 +4,7 @@
 
 * [R2](https://github.com/VirouxNicolas/caponweb/wiki/user-stories)
 
-* [R3]()
+* [R3](https://github.com/VirouxNicolas/caponweb/wiki/justification-choix-front-end)
 
 * [R4]()
 

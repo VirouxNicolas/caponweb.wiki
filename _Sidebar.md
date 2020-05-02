@@ -10,7 +10,7 @@
 
 * [R5](https://github.com/VirouxNicolas/caponweb/wiki/pr%C3%A9sentation-architecture)
 
-* [R6]()
+* [R6](https://github.com/VirouxNicolas/caponweb/wiki/diagramme-classes)
 
 * [R7]()
 

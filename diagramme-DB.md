@@ -1,1 +1,1 @@
-## Schéma de la base de données
+## Schéma de la base de données (_Maxime_)

@@ -34,6 +34,6 @@
 
 * [R17](https://github.com/VirouxNicolas/caponweb/wiki/resum%C3%A9-avec-le-client)
 
-* [R18]()
+* [R18](https://github.com/VirouxNicolas/caponweb/wiki/fonctionnement-du-groupe)
 
 * [R18]()

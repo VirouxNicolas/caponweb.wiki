@@ -9,10 +9,6 @@ Le club d'aéromodélisme de Pepinster voudrait mettre à jour leur site web car
 * VIROUX Nicolas  
 
 
-## Outils gestion de projet:
-* [Trello](https://trello.com/b/9oN1cOqR/caponweb)
-* [Clockify](https://clockify.me/tracker)
-
 ## Structure du site 
 ![caponweb](https://github.com/VirouxNicolas/caponweb/blob/master/caponweb.JPG)
 

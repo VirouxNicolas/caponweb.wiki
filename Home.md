@@ -1,1 +1,1 @@
-# Welcome to the caponweb wiki!
+# Bienvenue sur le wiki de caponweb!

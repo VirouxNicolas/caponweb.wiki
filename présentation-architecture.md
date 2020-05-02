@@ -1,1 +1,1 @@
-# Présentation architecture, fonctionnelent du site et techniques de déploiement
+# Présentation architecture, fonctionnelent du site et techniques de déploiement (_Nicolas_)

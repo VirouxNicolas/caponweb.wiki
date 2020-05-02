@@ -1,1 +1,1 @@
-# Manuel d'installation
+# Manuel d'installation (_Nicolas_)

@@ -22,7 +22,7 @@
 
 * [R11](https://github.com/VirouxNicolas/caponweb/wiki/Tous-les-liens-du-projet)
 
-* [R12]()
+* [R12](https://github.com/VirouxNicolas/caponweb/wiki/documentation)
 
 * [R13]()
 

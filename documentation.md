@@ -1,1 +1,1 @@
-# Les documents préparés pour chaque coaching
+# Les documents préparés pour chaque coaching (_Maxime_)

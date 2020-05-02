@@ -18,7 +18,7 @@
 
 * [R9](https://github.com/VirouxNicolas/caponweb/wiki/api-rest)
 
-* [R10]()
+* [R10](https://github.com/VirouxNicolas/caponweb/wiki/manuel-d'installation)
 
 * [R11](https://github.com/VirouxNicolas/caponweb/wiki/Tous-les-liens-du-projet)
 

@@ -1,1 +1,1 @@
-# Diagramme de classes
+# Diagramme de classes (_Ibrahima_)

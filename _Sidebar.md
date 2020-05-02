@@ -32,7 +32,7 @@
 
 * [R16](https://github.com/VirouxNicolas/caponweb/wiki/references)
 
-* [R17]()
+* [R17](https://github.com/VirouxNicolas/caponweb/wiki/resum%C3%A9-avec-le-client)
 
 * [R18]()
 

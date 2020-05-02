@@ -6,7 +6,7 @@
 
 * [R3](https://github.com/VirouxNicolas/caponweb/wiki/justification-choix-front-end)
 
-* [R4]()
+* [R4](https://github.com/VirouxNicolas/caponweb/wiki/justification-choix-back-end)
 
 * [R5]()
 

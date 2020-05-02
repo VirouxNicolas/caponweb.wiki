@@ -12,7 +12,7 @@
 
 * [R6](https://github.com/VirouxNicolas/caponweb/wiki/diagramme-classes)
 
-* [R7]()
+* [R7](https://github.com/VirouxNicolas/caponweb/wiki/choix-db)
 
 * [R8](https://github.com/VirouxNicolas/caponweb/wiki/diagramme-DB)
 

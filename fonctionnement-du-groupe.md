@@ -1,0 +1,1 @@
+# Explication du fontionnement du groupe

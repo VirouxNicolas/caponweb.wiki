@@ -2,7 +2,7 @@
 
 * [R1](https://github.com/VirouxNicolas/caponweb/wiki/Description-du-projet)
 
-* [R2]()
+* [R2](https://github.com/VirouxNicolas/caponweb/wiki/user-stories)
 
 * [R3]()
 

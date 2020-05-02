@@ -1,1 +1,1 @@
-# Explication du fontionnement du groupe
+# Explication du fontionnement du groupe (_Maxime_)

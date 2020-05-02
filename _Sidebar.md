@@ -16,7 +16,7 @@
 
 * [R8](https://github.com/VirouxNicolas/caponweb/wiki/diagramme-DB)
 
-* [R9]()
+* [R9](https://github.com/VirouxNicolas/caponweb/wiki/api-rest)
 
 * [R10]()
 

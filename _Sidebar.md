@@ -10,30 +10,30 @@
 
 * [R5: Archictecture fonctionnement site](https://github.com/VirouxNicolas/caponweb/wiki/pr%C3%A9sentation-architecture)
 
-* [R6](https://github.com/VirouxNicolas/caponweb/wiki/diagramme-classes)
+* [R6: Diagramme de classe](https://github.com/VirouxNicolas/caponweb/wiki/diagramme-classes)
 
-* [R7](https://github.com/VirouxNicolas/caponweb/wiki/choix-db)
+* [R7: Justification BDD](https://github.com/VirouxNicolas/caponweb/wiki/choix-db)
 
-* [R8](https://github.com/VirouxNicolas/caponweb/wiki/diagramme-DB)
+* [R8: Diagramme BDD](https://github.com/VirouxNicolas/caponweb/wiki/diagramme-DB)
 
-* [R9](https://github.com/VirouxNicolas/caponweb/wiki/api-rest)
+* [R9: Documentation API Rest](https://github.com/VirouxNicolas/caponweb/wiki/api-rest)
 
-* [R10](https://github.com/VirouxNicolas/caponweb/wiki/manuel-d'installation)
+* [R10: Manuel d'installation](https://github.com/VirouxNicolas/caponweb/wiki/manuel-d'installation)
 
-* [R11](https://github.com/VirouxNicolas/caponweb/wiki/Tous-les-liens-du-projet)
+* [R11: Liens](https://github.com/VirouxNicolas/caponweb/wiki/Tous-les-liens-du-projet)
 
-* [R12](https://github.com/VirouxNicolas/caponweb/wiki/documentation)
+* [R12: Documents coaching](https://github.com/VirouxNicolas/caponweb/wiki/documentation)
 
-* [R13](https://github.com/VirouxNicolas/caponweb/wiki/test-unitaire)
+* [R13: Tests unitaires](https://github.com/VirouxNicolas/caponweb/wiki/test-unitaire)
 
-* [R14](https://github.com/VirouxNicolas/caponweb/wiki/securit%C3%A9)
+* [R14: Aspects Securité](https://github.com/VirouxNicolas/caponweb/wiki/securit%C3%A9)
 
-* [R15](https://github.com/VirouxNicolas/caponweb/wiki/presentation)
+* [R15: Présenation de tous les aspects du projet](https://github.com/VirouxNicolas/caponweb/wiki/presentation)
 
-* [R16](https://github.com/VirouxNicolas/caponweb/wiki/references)
+* [R16: Réferences](https://github.com/VirouxNicolas/caponweb/wiki/references)
 
-* [R17](https://github.com/VirouxNicolas/caponweb/wiki/resum%C3%A9-avec-le-client)
+* [R17: Résumé des interractions avec le client](https://github.com/VirouxNicolas/caponweb/wiki/resum%C3%A9-avec-le-client)
 
-* [R18](https://github.com/VirouxNicolas/caponweb/wiki/fonctionnement-du-groupe)
+* [R18: Collaboration](https://github.com/VirouxNicolas/caponweb/wiki/fonctionnement-du-groupe)
 
-* [R19](https://github.com/VirouxNicolas/caponweb/wiki/conclusion)
+* [R19: Conclusion Personnelles](https://github.com/VirouxNicolas/caponweb/wiki/conclusion)

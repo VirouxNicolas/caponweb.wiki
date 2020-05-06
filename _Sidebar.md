@@ -1,14 +1,14 @@
 # **Wiki**
 
-* [R1 Description du projet](https://github.com/VirouxNicolas/caponweb/wiki/Description-du-projet)
+* [R1: Description du projet](https://github.com/VirouxNicolas/caponweb/wiki/Description-du-projet)
 
-* [R2](https://github.com/VirouxNicolas/caponweb/wiki/user-stories)
+* [R2: User stories](https://github.com/VirouxNicolas/caponweb/wiki/user-stories)
 
-* [R3](https://github.com/VirouxNicolas/caponweb/wiki/justification-choix-front-end)
+* [R3: Choix Front-end](https://github.com/VirouxNicolas/caponweb/wiki/justification-choix-front-end)
 
-* [R4](https://github.com/VirouxNicolas/caponweb/wiki/justification-choix-back-end)
+* [R4: Choix Back-end](https://github.com/VirouxNicolas/caponweb/wiki/justification-choix-back-end)
 
-* [R5](https://github.com/VirouxNicolas/caponweb/wiki/pr%C3%A9sentation-architecture)
+* [R5: Archictecture fonctionnement site](https://github.com/VirouxNicolas/caponweb/wiki/pr%C3%A9sentation-architecture)
 
 * [R6](https://github.com/VirouxNicolas/caponweb/wiki/diagramme-classes)
 

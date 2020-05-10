@@ -28,7 +28,7 @@
 
 * [R14: Aspects Securité](https://github.com/VirouxNicolas/caponweb/wiki/securit%C3%A9)
 
-* [R15: Présenation de tous les aspects du projet](https://github.com/VirouxNicolas/caponweb/wiki/presentation)
+* [R15: Présentation de tous les aspects du projet](https://github.com/VirouxNicolas/caponweb/wiki/presentation)
 
 * [R16: Réferences](https://github.com/VirouxNicolas/caponweb/wiki/references)
 

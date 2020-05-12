@@ -26,3 +26,10 @@ Description:
 Si le formulaire est validé et la news insérée dans la DB, vide le formulaire et affiche un message “Votre news est bien crée, en attente de validation par l’administrateur”
 
 ![creationArticle](https://github.com/VirouxNicolas/caponweb/blob/master/PicturesWiki/3.JPG)
+
+--------------------------------------------------------------------------------------------------------------------------
+
+## En tant que visiteur, j'aimerais pouvoir m’inscrire à une compétition afin de pouvoir y participer, organisée par le club caponweb
+* TS : quand le visiteur clique sur “inscription compétition”, il est dirigé vers un formulaire à remplir
+* TS: Création du formulaire avec les champs suivants: Nom, prénom, nationalité, Senior/Junior, FAI Licence, Category, adresse mail, Banquet réservation et message
+

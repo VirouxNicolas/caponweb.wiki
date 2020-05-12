@@ -24,3 +24,5 @@ Description:
 `/caponweb/api/apiHandler.php?action=addNew`
 
 Si le formulaire est validé et la news insérée dans la DB, vide le formulaire et affiche un message “Votre news est bien crée, en attente de validation par l’administrateur”
+
+![creationArticle](https://github.com/VirouxNicolas/caponweb/blob/master/PicturesWiki/3.JPG)

@@ -6,3 +6,9 @@ Pour ce projet, nous avons utilisé des containers Docker afin de déployer les 
 
 
 Pour ce qui est de la sécurité de notre DNS, nous avons mis en place le protocole DNSSEC qui permet de gérer la protection de données et les enregistrement DNS. A propos de la sécurisation du web, nous avons configuré le certificat SSL pour le serveur Web, notre site est accessible en HTTPS.
+
+En ce qui concerne la sécurité de la base de données, d’une part nous avons refusé l’accès en root afin de réduire les tentatives d’accès à la base de données. D’une autre part, nous avons crypté nos mots de passe en « MD5 ». Notre base de données est utilisée via un container Docker.
+
+Pour notre api, nous comptons utiliser la technique HTTP Basic Authentication pour la sécuriser. Cela consiste à envoyer le login et le mot de passe dans l’entête de chaque requête. Nous allons utiliser le protocole HTTP en mode chiffré pour ne pas que le mot de passe soit en claire.
+
+Pour les formulaires, nous ne faisons pas confiance à ce que l’utilisateur va introduire, c’est pour cela que nous utilisons “ htmlspecialchars “ pour chaque donnée récupéré via $_POST qui est une des fonctions globales de PHP.

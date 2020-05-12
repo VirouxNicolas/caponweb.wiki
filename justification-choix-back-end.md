@@ -13,4 +13,14 @@ En ce qui concerne notre base de données, nous avons pris la décision de trava
 
 ## 4. API Rest
 
+Afin de communiquer avec notre base de données dans le but de stocker, récupérer, modifier et supprimer les données qui se trouvent dans notre base de données MySQL, nous avons fait le choix de mettre en place une API Rest.
+Les API Rest sont basées en HTTP et envoie des requêtes entre le client et le serveur ces requêtes sont :
+* GET  
+* POST
+* PUT
+* DELETE
+* UPDATE
+Nous avons choisi de travailler avec ce type d’API car nous sommes familier avec les requêtes HTTP ainsi que les réponses envoyées par le serveur en JSON. Nous aurions pu opter pour l’API SOAP qui n’est pas structurée et qui ressemble plus à un protocole. Nous n’avons pas opté pour cette technique car contrairement à Rest, les données sont envoyées sous-forme de XML, nous préférons travailler avec du JSON.
+
+
 ## 5. Nginx

@@ -15,3 +15,13 @@ Description:
 * TS : Quand on clique sur “créer une news” une page s’ouvre avec le formulaire de création d’un article
 
 ![creationArticle](https://github.com/VirouxNicolas/caponweb/blob/master/PicturesWiki/2.png)
+
+* TS: Ajouter un formulaire de création avec les champs nom de l’auteur, email, titre de l’article, message et la possibilité d’ajouter une image.
+* TS: Dans le champs “nom de l’auteur”, “titre de l’article” vérifier que l’utilisateur entre bien une chaîne de caractère (string) vérification à la fois back-end et front-end 
+* TS: Dans le champs “email”, utiliser la fonction (FILTER_VALIDATE_EMAIL)pour s’assurer que le membre entre bien une adresse email valable.vérification à la fois back-end et front-end 
+* TS: Si champs image, obligez le membre à uploader que les images de type JPG, PNG.
+* TS: en cas d’erreur, afficher un popup avec un message
+* TS: insérer les données dans la base de données à l’aide d’une api rest
+`/caponweb/api/apiHandler.php?action=addNew`
+
+Si le formulaire est validé et la news insérée dans la DB, vide le formulaire et affiche un message “Votre news est bien crée, en attente de validation par l’administrateur”

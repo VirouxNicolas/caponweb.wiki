@@ -1,4 +1,4 @@
-# Projet: Développement du site caponweb (_Maxime_)
+# Projet: Développement du site caponweb 
 
 ## Description 
 Notre client est le club d'aéromodélisme de Pepinster. Ce club est composé d'une vingtaine de membres. Lorsque la météo le permet, les membres vont pratiquer leur loisir à leur terrain situé à Pepinster. En plus de cela, le comité organise tous les ans une compétition internationale qui accueillent une centaine participants.

@@ -30,6 +30,27 @@ Si le formulaire est validé et la news insérée dans la DB, vide le formulaire
 --------------------------------------------------------------------------------------------------------------------------
 
 ## En tant que visiteur, j'aimerais pouvoir m’inscrire à une compétition afin de pouvoir y participer, organisée par le club caponweb
+* TS: Avoir un onglet "Inscription compétition" dans la barre de navigation.
+
+![creationArticle](https://github.com/VirouxNicolas/caponweb/blob/master/PicturesWiki/5.JPG)
+
 * TS : quand le visiteur clique sur “inscription compétition”, il est dirigé vers un formulaire à remplir
 * TS: Création du formulaire avec les champs suivants: Nom, prénom, nationalité, Senior/Junior, FAI Licence, Category, adresse mail, Banquet réservation et message
+
+![creationArticle](https://github.com/VirouxNicolas/caponweb/blob/master/PicturesWiki/4.JPG)
+
+* TS: Champs Nationalité: Afficher toutes les nationalités
+* TS: Champs Senior/Junior: Afficher Senior/Junior
+* TS: Dans les champs: nom, prénom s’assurer que l’utilisateur ne rentre que des chaînes de caractères (string)
+* TS : Ajouter un bouton pour soumettre les données du formulaire.
+* TS : Vérification des données introduites dans le champ mail
+* TS: Si toutes les données sont valides,envoi du mail à l'administrateur du site
+* TS: Mise en place de msmtp (Service de client SMTP) pour l'envoi et la réception des courriers électroniques
+* TS: Création d'une adresse mail (contact.caponweb@gmail.com)
+* TS: Configuration des paramètres SMTP (gmail) (port, username, serveur,password)
+Validation de la US: Test de l’envoi d’un mail et de la réception de celui-ci à l’adresse mail suivante (contact.caponweb@gmail.com)
+
+![creationArticle](https://github.com/VirouxNicolas/caponweb/blob/master/PicturesWiki/6.JPG)
+
+
 

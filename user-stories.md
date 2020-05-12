@@ -1,4 +1,4 @@
-# Liste des user stories (_Nicolas_)
+# Liste des user stories
 
 ## Backlog
 https://docs.google.com/document/d/1y1IdTNeMnzpW_mg0m6PwGJ-6Mem_aDzjl8z15hxGU8c/edit?usp=sharing

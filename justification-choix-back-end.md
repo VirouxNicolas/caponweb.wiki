@@ -20,6 +20,7 @@ Les API Rest sont basées en HTTP et envoie des requêtes entre le client et le 
 * PUT
 * DELETE
 * UPDATE
+
 Nous avons choisi de travailler avec ce type d’API car nous sommes familier avec les requêtes HTTP ainsi que les réponses envoyées par le serveur en JSON. Nous aurions pu opter pour l’API SOAP qui n’est pas structurée et qui ressemble plus à un protocole. Nous n’avons pas opté pour cette technique car contrairement à Rest, les données sont envoyées sous-forme de XML, nous préférons travailler avec du JSON.
 
 

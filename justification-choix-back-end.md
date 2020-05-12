@@ -26,3 +26,5 @@ Nous avons choisi de travailler avec ce type d’API car nous sommes familier av
 Afin de communiquer et de traiter les données récupérées via nos APIs, nous avons utilisé la bibliothèque Curl qui signifie Client URL. Cette bibliothèque est la plus efficace et la plus utilisée pour la communication avec une API, c’est un outil multiplateforme et facile à utiliser. Grâce à elle nous avons pu récupérer les données renvoyées par nos APIs afin de les traiter pour ensuite les afficher en HTML.
 
 ## 5. Nginx
+
+Nous avons dû choisir un serveur web, alors que nous aurions pu opter pour Apache, nous avons pris la décision de travailler avec Nginx. C’est un logiciel libre qui demande moins de ressources car, il est conçu pour utiliser le moins de mémoire possible. Il gère les requêtes web de manière asynchrone et événementielle, ce qui réduit l’utilisation de la mémoire. 

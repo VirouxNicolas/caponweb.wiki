@@ -9,6 +9,7 @@ C'est pour cela que nous avons collaboré avec eux afin de leur offrir une plate
 
 * Une partie vitrine qui présente le club, son historique, ses tarifs d'inscription, une galerie photo...
 * Un système de publication d'articles
+* Un système d'inscription à leur concours international annuel
 * un système de présence sur le terrain d'entrainement (utile pour la réouverture du club post COVID19).
 
 

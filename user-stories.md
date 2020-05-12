@@ -49,7 +49,8 @@ Si le formulaire est validé et la news insérée dans la DB, vide le formulaire
 * TS: Mise en place de msmtp (Service de client SMTP) pour l'envoi et la réception des courriers électroniques
 * TS: Création d'une adresse mail (contact.caponweb@gmail.com)
 * TS: Configuration des paramètres SMTP (gmail) (port, username, serveur,password)
-Validation de la US: Test de l’envoi d’un mail et de la réception de celui-ci à l’adresse mail suivante (contact.caponweb@gmail.com)
+* TS: envoie des données du formulaire dans la table inscription_contest via l'API Rest (`http://51.75.126.61/api/apiHandler.php?action=addInscriptionContest`)
+Validation de la US: Test de l’envoi d’un mail et de la réception de celui-ci à l’adresse mail suivante (contact.caponweb@gmail.com) 
 
 ![creationArticle](https://github.com/VirouxNicolas/caponweb/blob/master/PicturesWiki/6.JPG)
 

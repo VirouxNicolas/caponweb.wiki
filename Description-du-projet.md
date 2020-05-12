@@ -18,6 +18,5 @@ C'est pour cela que nous avons collaboré avec eux afin de leur offrir une plate
 * VIROUX Nicolas  
 
 
-## Structure du site 
-![caponweb](https://github.com/VirouxNicolas/caponweb/blob/master/caponweb.JPG)
+
 

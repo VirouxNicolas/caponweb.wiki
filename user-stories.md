@@ -30,7 +30,7 @@ Si le formulaire est validé et la news insérée dans la DB, vide le formulaire
 --------------------------------------------------------------------------------------------------------------------------
 --------------------------------------------------------------------------------------------------------------------------
 
-## En tant que visiteur, j'aimerais pouvoir m’inscrire à une compétition afin de pouvoir y participer, organisée par le club caponweb
+## US_02: En tant que visiteur, j'aimerais pouvoir m’inscrire à une compétition afin de pouvoir y participer, organisée par le club caponweb
 * TS: Avoir un onglet "Inscription compétition" dans la barre de navigation.
 
 ![creationArticle](https://github.com/VirouxNicolas/caponweb/blob/master/PicturesWiki/5.JPG)

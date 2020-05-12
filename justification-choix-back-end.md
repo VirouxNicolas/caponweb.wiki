@@ -6,3 +6,9 @@ Nous avons choisi de travailler avec PHP car c’est un logiciel open source tr�
 Ce type de langage est facile à héberger, il est supporté par plusieurs types d’hébergement. Par exemple, nous avons décidé d’héberger notre site sur un VPS que nous avons configuré au préalable, cette technique était totalement en accord avec le fait de travailler avec ce langage.
 
 ## 2. MySQL 
+
+## 3. Curl 
+
+## 4. API Rest
+
+## 5. Nginx

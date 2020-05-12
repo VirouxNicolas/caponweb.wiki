@@ -12,6 +12,9 @@ C'est pour cela que nous avons collaboré avec eux afin de leur offrir une plate
 * Un système d'inscription à leur concours international annuel
 * un système de présence sur le terrain d'entrainement (utile pour la réouverture du club post COVID19).
 
+## Schéma du site
+
+![creationArticle](https://github.com/VirouxNicolas/caponweb/blob/master/PicturesWiki/9.JPG)
 
 ## Composition du groupe
 * CONDE Ibrahima 

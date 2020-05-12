@@ -55,5 +55,16 @@ Validation de la US: Test de l’envoi d’un mail et de la réception de celui-
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+# US_03: En tant que visiteur , j'aimerais pouvoir contacter l’administrateur du site en cas de question
+* TS: Avoir un onglet "Contact" dans la barre de navigation.
+
+![creationArticle](https://github.com/VirouxNicolas/caponweb/blob/master/PicturesWiki/7.JPG)
+
+* TS : Redirection du client vers le formulaire de contact
+* TS: Formulaire de contact contenant les champs: Nom, Prénom, adresse mail et message. 
+
+![creationArticle](https://github.com/VirouxNicolas/caponweb/blob/master/PicturesWiki/8.JPG)
+
+
 
 

@@ -6,4 +6,4 @@ Nous avons choisi de travailler avec un template bootstrap. Bootstrap est un fra
 *  A son systeme de grille simple et efficace.
 *  Aux différentes class disponibles (.navbar, .btn etc.)
 
-## Javasscript
+## Javascript

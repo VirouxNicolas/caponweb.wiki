@@ -65,6 +65,9 @@ Validation de la US: Test de l’envoi d’un mail et de la réception de celui-
 
 ![creationArticle](https://github.com/VirouxNicolas/caponweb/blob/master/PicturesWiki/8.JPG)
 
+* TS : Ajouter un bouton pour soumettre les données du formulaire.
+* TS : Envoi du mail à l'administrateur du site
+
 
 
 

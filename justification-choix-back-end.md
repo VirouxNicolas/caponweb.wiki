@@ -7,6 +7,8 @@ Ce type de langage est facile à héberger, il est supporté par plusieurs types
 
 ## 2. MySQL 
 
+En ce qui concerne notre base de données, nous avons pris la décision de travailler avec MySQL qui est un système de gestion de base de données relationnel (SGBDR). C’est un des SGBD le plus connu et le plus utilisé. Etant donnée qu’il est fort connu et fort utilisé, cela nous assure une certaine fiabilité et sécurité pour les données que nous stockerons dans son système.
+
 ## 3. Curl 
 
 ## 4. API Rest

@@ -45,6 +45,7 @@ Si le formulaire est validé et la news insérée dans la DB, vide le formulaire
 * TS: Dans les champs: nom, prénom s’assurer que l’utilisateur ne rentre que des chaînes de caractères (string)
 * TS : Ajouter un bouton pour soumettre les données du formulaire.
 * TS : Vérification des données introduites dans le champ mail
+* TS: Mise en place d'un captcha pour vérifier la véracité de l'utilisateur
 * TS: Si toutes les données sont valides,envoi du mail à l'administrateur du site
 * TS: Mise en place de msmtp (Service de client SMTP) pour l'envoi et la réception des courriers électroniques
 * TS: Création d'une adresse mail (contact.caponweb@gmail.com)
@@ -52,7 +53,9 @@ Si le formulaire est validé et la news insérée dans la DB, vide le formulaire
 * TS: envoie des données du formulaire dans la table inscription_contest via l'API Rest (`http://51.75.126.61/api/apiHandler.php?action=addInscriptionContest`)
 Validation de la US: Test de l’envoi d’un mail et de la réception de celui-ci à l’adresse mail suivante (contact.caponweb@gmail.com) 
 
+
 ![creationArticle](https://github.com/VirouxNicolas/caponweb/blob/master/PicturesWiki/6.JPG)
+
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 

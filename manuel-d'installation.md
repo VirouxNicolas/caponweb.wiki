@@ -24,21 +24,21 @@ Ensuite, ouvrir la configuration avec nano ou vim  > sudo nano /etc/nginx/conf.d
 Et pour terminer, remplacer l'ancienne config par celle-ci dessous :
 
 
-`server {
-        `listen [::]:80 default_server;`
-        `listen 80 default_server;`
-        `root /usr/share/nginx/html/www;`
-        `index index.html index.htm index.php;
+`server {`
+        ``listen [::]:80 default_server;``
+        ``listen 80 default_server;``
+        ``root /usr/share/nginx/html/www;``
+        ``index index.html index.htm index.php;`
 
 
-           `location ~ \.php$ {`
-                `try_files $uri =404;`
-                `fastcgi_index index.php;`
-                `fastcgi_pass unix:/var/run/php/php7.3-fpm.sock;`
-                `fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;`
-                `include /etc/nginx/fastcgi_params;`
-        `}`
-`}`
+           ``location ~ \.php$ {``
+                ``try_files $uri =404;``
+                ``fastcgi_index index.php;``
+                ``fastcgi_pass unix:/var/run/php/php7.3-fpm.sock;``
+                ``fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;``
+                ``include /etc/nginx/fastcgi_params;``
+        ``}``
+``}``
 
 
 **Installation de la base de données**

@@ -24,11 +24,11 @@ Ensuite, ouvrir la configuration avec nano ou vim  > sudo nano /etc/nginx/conf.d
 Et pour terminer, remplacer l'ancienne config par celle-ci dessous :
 
 
-`server {`
+`server {
         `listen [::]:80 default_server;`
         `listen 80 default_server;`
         `root /usr/share/nginx/html/www;`
-        `index index.html index.htm index.php;`
+        `index index.html index.htm index.php;
 
 
            `location ~ \.php$ {`

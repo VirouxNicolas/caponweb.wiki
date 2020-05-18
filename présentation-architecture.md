@@ -7,3 +7,6 @@
 
 ## Fonctionnement du site:
 
+
+## Techniques de déploiement
+

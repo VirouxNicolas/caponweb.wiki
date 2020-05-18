@@ -1,4 +1,4 @@
-# Présentation aspect sécurité (_Nicolas_)
+# Présentation aspect sécurité 
 
 Nous avons mis en place un logiciel qui se nomme Fail2Ban. Celui-ci est utile pour la prévention des intrusions. Nous l’avons utilisé afin qu’il nous envoie un mail à chaque fois qu’il bannit une IP qui a tenté plusieurs fois d’accéder à notre VPS.
 

@@ -1,4 +1,4 @@
-# Présentation de tout aspect qui met en valeur le projet (_Nicolas_)
+# Présentation de tout aspect qui met en valeur le projet
 
 ## Serveur
 Nous avons décidé d'héberger notre site web grâce à un VPS. Ce VPS a été donné afin de pouvoir configurer nous-même notre serveur via des lignes de commande. Sur ce serveur nous avons utilisé Docker pour une question de simplicité avec lequel nous nous sommes familiarisé. Tous nos services tournent bien entendu via des containers.

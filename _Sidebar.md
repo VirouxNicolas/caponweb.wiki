@@ -22,8 +22,6 @@
 
 * [R11: Liens](https://github.com/VirouxNicolas/caponweb/wiki/Tous-les-liens-du-projet)
 
-* [R12: Documents coaching](https://github.com/VirouxNicolas/caponweb/wiki/documentation)
-
 * [R13: Tests unitaires](https://github.com/VirouxNicolas/caponweb/wiki/test-unitaire)
 
 * [R14: Aspects Securité](https://github.com/VirouxNicolas/caponweb/wiki/securit%C3%A9)

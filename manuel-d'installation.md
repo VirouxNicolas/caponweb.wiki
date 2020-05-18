@@ -30,6 +30,7 @@ Et pour terminer, remplacer l'ancienne config par celle-ci dessous :
         `root /usr/share/nginx/html/www;`
         `index index.html index.htm index.php;`
            `location ~ \.php$ {`
+``
                 `try_files $uri =404;`
                 `fastcgi_index index.php;`
                 `fastcgi_pass unix:/var/run/php/php7.3-fpm.sock;`

@@ -6,6 +6,6 @@ Nous avons décidé d'héberger notre site web grâce à un VPS. Ce VPS a été 
 De plus, pour ne pas devoir connaître l'adressage IP du VPS, nous avons modifié le ressource record dans le DNS de notre client.
 
 ##Utilisation du site
-Concernant l'utlisation de notre site, nous nous sommes penché sur plusieurs aspects qui concernent l'handicap.
+Concernant l'utilisation de notre site, nous nous sommes penché sur plusieurs aspects qui concernent l'handicap.
 Nous avons fait en sorte que les personnes souffrant d'handicap visuel puissent lire toutes les données présentes sur nos pages. Pour ce faire, nous avons fait attention à utiliser des couleurs et des contrastes de couleurs adaptés à cela.
 De plus, notre site est utilisable pour des personnes a handicap moteur ne sachant pas se servir d'une souris ou d'un pavé tactile. Il est donc possible de naviguer sur notre site via le bouton de tabulation 

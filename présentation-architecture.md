@@ -8,5 +8,5 @@
 ## Fonctionnement du site:
 
 
-## Techniques de déploiement
+## Techniques de déploiement:
 

@@ -1,4 +1,4 @@
-# Présentation architecture, fonctionnelent du site et techniques de déploiement (_Nicolas_)
+# Présentation architecture, fonctionnement du site et techniques de déploiement
 
 ## Architecture du site:
 

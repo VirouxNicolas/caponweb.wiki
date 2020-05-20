@@ -19,3 +19,5 @@
 9. https://openclassrooms.com/fr/courses/918836-concevez-votre-site-web-avec-php-et-mysql/4237646-decouvrez-le-fonctionnement-dun-site-ecrit-en-php
 
 10. https://www.youtube.com/watch?v=pUbrKIdUhjo
+
+11. https://openclassrooms.com/fr/courses/2091901-protegez-vous-efficacement-contre-les-failles-web/2769721-le-captcha

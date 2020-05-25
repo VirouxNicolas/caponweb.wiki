@@ -1,6 +1,8 @@
 # Conclusion personnelle
 
 ## CONDE Ibrahima
+Ce projet m’a beaucoup apporté aussi bien dans mes connaissances théoriques et pratiques que dans l’organisation et le travail en équipe. Malgré la complexité de ce projet, je pense avoir beaucoup appris dans la décomposition d’une tâche complexe en plus petites tâches plus abordables. 
+J’ai également beaucoup apprécié de travailler avec cette équipe, principalement grâce à l’ambiance qui régnait et qui nous poussait à chacuns de trouver des solutions aux problèmes qui ont jalonnés l'exécution de ce projet.
 
 
 ## LIBER Maxime

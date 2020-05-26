@@ -1,1 +1,4 @@
 # Résumé des interactions avec le client (_Maxime_)
+Lors du début de notre projet nous avions mis un planning de réunion avec notre client afin qu'il voit un maximum le site se créer et qu'il puisse nous dire si cela correspondait à ses besoins. Une fois qu'on avait une idée claire de ce qu'il voulait et que la partie "front-end" était en accord avec ses envies, nous nous sommes penché sur la partie "back-end" moins visible pour lui. Cette partie a nécéssité moins de réunions, cependant nous restions en contact constant avec celui-ci en cas de besoin d'éclaircissement sur le fonctionnement de ce qu'il souhaitait.
+
+Nos réunions se déroulaient principalement en réel jusqu'au confinement où nous avons du trouver une solution. La solution que nous avons utilisé est TeamViewer, cela nous permettait de partager notre écran afin de montrer le site aisément.

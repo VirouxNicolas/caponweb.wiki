@@ -39,15 +39,15 @@ Et pour terminer, remplacer l'ancienne config par celle-ci dessous :
 `}`
 
 Ensuite, pour le certificat HTTPS il suffit d'éxécuter les commandes suivantes : 
-* -add-apt-repository ppa:certbot/certbot
-* - apt-get update
-* - apt-get install python-certbot-nginx
-* - nginx -t && nginx -s reload
-* - certbot --nginx -d test.caponweb.be 
+*  add-apt-repository ppa:certbot/certbot
+*  apt-get update
+*  apt-get install python-certbot-nginx
+*  nginx -t && nginx -s reload
+*  certbot --nginx -d test.caponweb.be 
 
 Pour rendre le certificat de manière automatique 
-`- crontab -e`
-`- 0 12 * * * /usr/bin/certbot renew --quiet`
+* crontab -e
+* 0 12 * * * /usr/bin/certbot renew --quiet
 
 
 **Installation de la base de données**

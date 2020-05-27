@@ -21,3 +21,5 @@
 10. https://www.youtube.com/watch?v=pUbrKIdUhjo
 
 11. https://openclassrooms.com/fr/courses/2091901-protegez-vous-efficacement-contre-les-failles-web/2769721-le-captcha
+
+12. https://www.nginx.com/blog/using-free-ssltls-certificates-from-lets-encrypt-with-nginx/

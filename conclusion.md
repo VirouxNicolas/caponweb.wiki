@@ -10,3 +10,5 @@ Ce projet nous a permis de mettre en pratique pas mal d'aspects vu en cours (PHP
 
 
 ## VIROUX Nicolas
+
+Ce projet cela m'a permis d'approfondir mes connaissances en développement ainsi que d'améliorer ma faculté à travailler en équipe. Nous avons toujours gardé le même groupe de travail depuis le début de nos études, cela n'a fait que renforcer la cohésion du groupe. Le projet fut assez intéressant étant donné que nous avions pour nouvelle tâche de respecter les besoins du client. Par ailleurs, étant donné que nous savons comment chaque membre du groupe fonctionne, il a été simple pour nous de se répartir les tâches pour que chacun y trouve son compte.
